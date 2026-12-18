@@ -1,5 +1,5 @@
 # Hi, I'm Cindy :)
-I use my data science degree to do neuroinformatics, ML and BCI stuff. Please check out some of my work below  if you're interested and check out my passion project Alchemind 
+I use my data science degree to do neuroinformatics, ML and BCI stuff. Please check out some of my work below and my passion project Alchemind if you're interested!
 
 ## Projects
 - **eeg-motor-imagery-bci2a**: PyTorch pipeline for left vs. right motor imagery on a public dataset
