@@ -5,5 +5,5 @@ I use my data science degree to do neuroinformatics, ML and BCI stuff. Please ch
 - **eeg-motor-imagery-bci2a**: PyTorch pipeline decoding left vs. right motor imagery from EEG, BCI Competition IV 2a
 - **lhnt-eeg-1dcnn-baseline**: 1D CNN baseline for EEG classification at Longhorn Neurotech
 - **FinalProject_EEG**: EEG decoding of viewed image category, Egyptian cat vs. golf ball; Data Science II final project
-- **fmri-mvpa-brainiak**: Worked BrainIAK notebooks on fMRI MVPA and RSA, plus my RA Carnival 2026 talk
+- **fmri-mvpa-brainiak**: Worked BrainIAK notebooks on fMRI MVPA, plus my RA Carnival 2026 talk
 - **goris-lab-representational-geometry-poster**: Women in Neuroscience internship poster on representational geometry, Goris Lab
