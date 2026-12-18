@@ -1,5 +1,5 @@
 # Hi, I'm Cindy :)
-I am majoring in Behavioral & Social Data Science at UT Austin, graduating May 2027.
+I use my data science degree to do neuroinformatics, ML and BCI stuff. Thanks for coming by! 
 
 ## Projects
 - **eeg-motor-imagery-bci2a**: PyTorch pipeline for left vs. right motor imagery on a public dataset
